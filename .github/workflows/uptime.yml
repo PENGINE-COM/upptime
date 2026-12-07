@@ -25,18 +25,16 @@ jobs:
   release:
     name: Check status
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           ref: ${{ github.head_ref }}
-          token: ${{ github.token }}
+          token: ${{ secrets.GH_PAT || github.token }}
       - name: Check endpoint status
         uses: upptime/uptime-monitor@v1.40.1
         with:
           command: "update"
         env:
-          GH_PAT: ${{ github.token }}
+          GH_PAT: ${{ secrets.GH_PAT || github.token }}
           SECRETS_CONTEXT: ${{ toJson(secrets) }}

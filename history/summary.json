@@ -4,19 +4,19 @@
     "url": "https://api.giropro.pengine.com/hc",
     "icon": "https://icons.duckduckgo.com/ip3/api.giropro.pengine.com.ico",
     "slug": "giro-pro-api",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.44%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 416,
-    "timeDay": 391,
-    "timeWeek": 417,
-    "timeMonth": 400,
-    "timeYear": 400,
+    "time": 415,
+    "timeDay": 378,
+    "timeWeek": 414,
+    "timeMonth": 398,
+    "timeYear": 398,
     "dailyMinutesDown": {
-      "2026-12-21": 1
+      "2026-12-21": 8
     }
   },
   {

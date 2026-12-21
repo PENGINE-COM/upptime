@@ -4,18 +4,20 @@
     "url": "https://api.giropro.pengine.com/hc",
     "icon": "https://icons.duckduckgo.com/ip3/api.giropro.pengine.com.ico",
     "slug": "giro-pro-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 417,
-    "timeDay": 384,
-    "timeWeek": 408,
+    "time": 416,
+    "timeDay": 391,
+    "timeWeek": 417,
     "timeMonth": 400,
     "timeYear": 400,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-21": 1
+    }
   },
   {
     "name": "GiroPro Identity Server",
@@ -28,9 +30,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 403,
-    "timeDay": 360,
-    "timeWeek": 391,
+    "time": 402,
+    "timeDay": 378,
+    "timeWeek": 397,
     "timeMonth": 386,
     "timeYear": 386,
     "dailyMinutesDown": {}

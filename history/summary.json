@@ -6,18 +6,16 @@
     "slug": "giro-pro-api",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.44%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 415,
-    "timeDay": 378,
-    "timeWeek": 414,
-    "timeMonth": 398,
-    "timeYear": 398,
-    "dailyMinutesDown": {
-      "2026-12-21": 8
-    }
+    "timeDay": 398,
+    "timeWeek": 420,
+    "timeMonth": 400,
+    "timeYear": 400,
+    "dailyMinutesDown": {}
   },
   {
     "name": "GiroPro Identity Server",
@@ -31,10 +29,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 402,
-    "timeDay": 378,
-    "timeWeek": 397,
-    "timeMonth": 386,
-    "timeYear": 386,
+    "timeDay": 402,
+    "timeWeek": 403,
+    "timeMonth": 387,
+    "timeYear": 387,
     "dailyMinutesDown": {}
   }
 ]
